@@ -1,6 +1,4 @@
 # Jasper Reports
-This plugin contains :
-* 
 
 ## Hierarchical Jasper Report
 
@@ -10,6 +8,32 @@ Userview Menu
 ### Overview
 This Jasper Reports contains all the events on Calendar. This Plugin using Jaspersoft Studio to make a report.
 ![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/8cb24a5a-d1c9-41dd-96b1-9f985924873e)
+
+### Plugin Properties
+* Plugin Configuration Menu
+![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/d75fa512-3e2f-4e28-967b-a01850e0a39e)
+  - Id : Id of Plugin (Auto Generate)
+  - Custom ID : Custom Id for plugin
+  - Label : Label of Plugin
+
+* Plugin Configuration DataList
+![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/a7d1494c-bcb2-4de3-a146-440929ccd64c)
+  - DataList : The DataList that we use.
+  - DataList Filter : Contains name and value  used to filter the DataList
+  - Sort By : To sort the data based on  several conditions. Can be based on ID, date created, date modified, and many more.
+  - Sort Decending : To sort in descending order.
+  - Use REST API Driver (Experimental) : To use REST API.
+
+* Plugin Configuration Jasper Reports
+![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/810957c8-aee9-4529-873e-96498d76bcc2)
+  - Default Output : Default output for Jasper Report can be in HTML or PDF format.
+  - Export Options : Jasper report can be exported in PDF or Excel format. Choose one as needed.
+  - File Name : The name of the exported Jasper report. 
+  - Jasper Report Definition (JRXML) : HTML code that we get from the Jasper source report taht we have created in Jaspersoft Studio. Through this HTML code we can see the appearance of the report that we have created.
+
+* Plugin Report Parameters
+![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/5f5f05a0-669e-4cea-9919-551246efab2c)
+  - Jasper Parameters : contain the parameters needed to build the form.
 
 ### Step-By-Step making Jasper Report using Jaspersoft Studio
 * Install Jaspersoft Studio Community, use the ([Jaspersoft Community Edition](https://www.jaspersoft.com/products/jaspersoft-community)) site.
