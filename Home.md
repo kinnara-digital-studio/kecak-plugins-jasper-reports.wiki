@@ -1,4 +1,6 @@
 # Jasper Reports
+This plugin contains :
+* 
 
 ## Hierarchical Jasper Report
 
@@ -29,8 +31,7 @@ This Jasper Reports contains all the events on Calendar. This Plugin using Jaspe
 ![Jaspersoft Studio](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/3a1775e0-7976-465d-a085-e48b88f76430)
 * This is part contains title, page header, column header, detail 1, column footer, page footer, and summary.
 ![Jaspersoft Studio](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/44c8fce2-ffdd-41d6-be47-1ac66e7e05fe)
-  - Title : basically for the title of the page
-  - Page Header : for 
+For more details of the Jaspersoft Studio component can be seen in [User Interview and Design View Jaspersoft Studio](https://community.jaspersoft.com/documentation/jaspersoft%C2%AE-studio/tibco-jaspersoft-studio-user-guide/v900/jss-user-_-intro-user-interface/).
 * On the right side, there is Palette that contains Basic Elements and Composite Elements. Basic Elements contains Note, Image, Static Text, and many more. Composite Elements contains Page Number, Total Pages, Current Date, Time, and many more.
 
 ![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/36b9a482-6b21-4f7d-829e-63b82e05add0)
