@@ -32,6 +32,7 @@ This Jasper Reports contains all the events on Calendar. This Plugin using Jaspe
   - Title : basically for the title of the page
   - Page Header : for 
 * On the right side, there is Palette that contains Basic Elements and Composite Elements. Basic Elements contains Note, Image, Static Text, and many more. Composite Elements contains Page Number, Total Pages, Current Date, Time, and many more.
+
 ![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/36b9a482-6b21-4f7d-829e-63b82e05add0)
 * Here is an example of using basic elements. 
 ![Screenshot 2024-06-04 163901](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/4b5e262e-43be-430c-9d31-6f8c483feb6d)
