@@ -15,7 +15,7 @@ This Jasper Reports contains all the events on Calendar. This Plugin using Jaspe
 ### Plugin Properties
 * Plugin Configuration Menu
 ![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/d75fa512-3e2f-4e28-967b-a01850e0a39e)
-  - Id : Id of Plugin (Auto Generate)
+  - Id : Id of plugin (Auto Generate)
   - Custom ID : Custom Id for plugin
   - Label : Label of Plugin
 
