@@ -1,4 +1,7 @@
 # Jasper Reports
+The plugin contains : 
+* Retrieve data from DataList to be used in Jasper Report
+* Filtering data using REST API by utilizing parameters or using DataList Filter
 
 ## Hierarchical Jasper Report
 
@@ -19,7 +22,7 @@ This Jasper Reports contains all the events on Calendar. This Plugin using Jaspe
 * Plugin Configuration DataList
 ![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/a7d1494c-bcb2-4de3-a146-440929ccd64c)
   - DataList : The DataList that we use.
-  - DataList Filter : Contains name and value  used to filter the DataList
+  - DataList Filter : Contains name and value used to filter the DataList
   - Sort By : To sort the data based on  several conditions. Can be based on ID, date created, date modified, and many more.
   - Sort Decending : To sort in descending order.
   - Use REST API Driver (Experimental) : To use REST API.
@@ -47,21 +50,21 @@ This Jasper Reports contains all the events on Calendar. This Plugin using Jaspe
 * Select JSON File as type of Data Adapter and click next.
 * Fill the name and fill file/URL using JSON Array URL.
 * Open Postman Application and test the connection using the url before, and get the authorization username and password in headers section, then copy it.
+![headers postman](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/62982d10-cc6a-4228-b87a-9bded94968ec)
 * Back to Jaspersoft Studio, after fill url click options then select Http Headers and click add.
+* Create parameters on kecak, you can use parameters to fetch the required data from web to Jasper or to filter DataList using REST API.
 * Fill name of parameter with word "Authorization" and fill value using authorization header from Postman. Click OK.
 * Then click Test to check the connection. If you got success notification, the connection is already done. Then click Finish.
 * Create a new Jasper Report on the project and select Blank A4.
-* Here is the view of Jaspersoft Studio
+* Here is the view of Jaspersoft Studio.
 ![Jaspersoft Studio](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/3a1775e0-7976-465d-a085-e48b88f76430)
 * This is part contains title, page header, column header, detail 1, column footer, page footer, and summary.
 ![Jaspersoft Studio](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/44c8fce2-ffdd-41d6-be47-1ac66e7e05fe)
 For more details of the Jaspersoft Studio component can be seen in [User Interview and Design View Jaspersoft Studio](https://community.jaspersoft.com/documentation/jaspersoft%C2%AE-studio/tibco-jaspersoft-studio-user-guide/v900/jss-user-_-intro-user-interface/).
 * On the right side, there is Palette that contains Basic Elements and Composite Elements. Basic Elements contains Note, Image, Static Text, and many more. Composite Elements contains Page Number, Total Pages, Current Date, Time, and many more.
-
 ![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/36b9a482-6b21-4f7d-829e-63b82e05add0)
 * Here is an example of using basic elements. 
 ![Screenshot 2024-06-04 163901](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/4b5e262e-43be-430c-9d31-6f8c483feb6d)
-
 
 # Version History
 * Initial creation : 2024/06/04
