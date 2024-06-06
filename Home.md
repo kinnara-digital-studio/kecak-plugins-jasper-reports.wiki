@@ -49,11 +49,9 @@ This Jasper Reports contains all the events on Calendar. This Plugin using Jaspe
 * Fill the file name and don't forget to select the parent folder based on the name of the project and click next.
 * Select JSON File as type of Data Adapter and click next.
 * Fill the name and fill file/URL using JSON Array URL.
-* Open Postman Application and test the connection using the url before, and get the authorization username and password in headers section, then copy it.
-![headers postman](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/62982d10-cc6a-4228-b87a-9bded94968ec)
-* Back to Jaspersoft Studio, after fill url click options then select Http Headers and click add.
+* After fill url click options then select Http Headers and click add.
 * Create parameters on kecak, you can use parameters to fetch the required data from web to Jasper or to filter DataList using REST API.
-* Fill name of parameter with word "Authorization" and fill value using authorization header from Postman. Click OK.
+* Fill name of parameter with word "Authorization" and fill value using base64 username:password to connect the web. Click OK.
 * Then click Test to check the connection. If you got success notification, the connection is already done. Then click Finish.
 * Create a new Jasper Report on the project and select Blank A4.
 * Here is the view of Jaspersoft Studio.
