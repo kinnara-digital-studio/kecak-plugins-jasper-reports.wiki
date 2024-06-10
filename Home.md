@@ -2,7 +2,7 @@
 The plugin contains : 
 * Retrieve data from DataList to be used in Jasper Report
 * Filtering data using REST API by utilizing parameters or using DataList Filter
-* Jasper Report Tool to generate PDF from DataList and store the file into disk
+* Jasper Tool to generate PDF from DataList and store the file into disk
 
 ## Hierarchical Jasper Report
 
