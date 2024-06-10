@@ -10,8 +10,10 @@ The plugin contains :
 Userview Menu
 
 ### Overview
-This Jasper Reports contains all the events on Calendar. This Plugin using Jaspersoft Studio to make a report.
+* Jasper Reports contains all the events on Calendar. This Plugin using Jaspersoft Studio to make a report.
 ![image](https://github.com/kinnara-digital-studio/kecak-plugins-jasper-reports/assets/163828168/8cb24a5a-d1c9-41dd-96b1-9f985924873e)
+
+* Jasper Tool contains userview 
 
 ### Plugin Properties
 * Plugin Configuration Menu
